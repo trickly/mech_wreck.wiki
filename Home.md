@@ -8,10 +8,10 @@ Playable through local Wi-Fi on Windows, Mac, and Android. Supports up to 4 play
 
 On Android, one can use their left hand on the touch pad to move their mech and their right hand to shoot in the direction of the point of contact. The right hand can also switch between weapons.
 On Windows and Mac, users can utilize a mouse between menus. During gameplay, the mouse can also be used to aim and shoot. Also, the following keys are used to play the game. 
-*A - Left
-*S - Down
-*D - Right
-*W - Up
-*P - Pause
-*R - Switch Weapons 
+* A - Left
+* S - Down
+* D - Right
+* W - Up
+* P - Pause
+* R - Switch Weapons 
 
