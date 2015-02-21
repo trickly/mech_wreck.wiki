@@ -17,4 +17,4 @@ On Windows and Mac, users can utilize a mouse between menus. During gameplay, th
 
 #Screenshots
 
-![1](http://mech_wreck/Screenshots/1.png)
+![1](https://raw.githubusercontent.com/trickly/mech_wreck/master/Screenshots/1.png)
