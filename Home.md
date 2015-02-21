@@ -17,4 +17,4 @@ On Windows and Mac, users can utilize a mouse between menus. During gameplay, th
 
 #Screenshots
 
-![](mech_wreck/Screenshots/1.png)
+![1](http://mech_wreck/Screenshots/1.png)
