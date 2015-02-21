@@ -14,4 +14,7 @@ On Windows and Mac, users can utilize a mouse between menus. During gameplay, th
 * W - Up
 * P - Pause
 * R - Switch Weapons 
- 
+
+#Screenshots
+
+![](mech_wreck/Screenshots/1.png)
